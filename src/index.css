@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+:root {
+    font-family: Inter, "Segoe UI", system-ui, sans-serif;
+    color: #132e39;
+    background: #f3f7f8;
+    line-height: 1.5;
+    --teal: #087568;
+    --muted: #506975;
+    --border: #dae5e8;
+}
+body, h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(28px, 4vw, 36px); letter-spacing: -.04em; }
+h2 { font-size: 20px; letter-spacing: -.02em; }
+p, small { color: var(--muted); }
+input, select, button { font: inherit; max-width: 100%; }
+button, select { cursor: pointer; }
+button {
+    border: 0;
+    background: var(--teal);
+    color: white;
+    font-weight: 600;
+    padding: 11px 17px;
+    border-radius: 9px;
+}
+button:hover { filter: brightness(.94); }
+input, select {
+    background: white;
+    color: inherit;
+    border: 1px solid #b9cbd2;
+    border-radius: 9px;
+    padding: 11px 13px;
+    min-width: 0;
+}
+:focus-visible { outline: 3px solid #2e91e4; outline-offset: 3px; }

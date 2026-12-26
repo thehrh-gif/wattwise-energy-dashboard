@@ -1,0 +1,50 @@
+[
+    {
+        "month": "January",
+        "consumption": 1200
+    },
+    {
+        "month": "February",
+        "consumption": 1450
+    },
+    {
+        "month": "March",
+        "consumption": 1600
+    },
+    {
+        "month": "April",
+        "consumption": 1850
+    },
+    {
+        "month": "May",
+        "consumption": 2200
+    },
+    {
+        "month": "June",
+        "consumption": 2600
+    },
+    {
+        "month": "July",
+        "consumption": 2450
+    },
+    {
+        "month": "August",
+        "consumption": 2300
+    },
+    {
+        "month": "September",
+        "consumption": 1900
+    },
+    {
+        "month": "October",
+        "consumption": 1750
+    },
+    {
+        "month": "November",
+        "consumption": 1650
+    },
+    {
+        "month": "December",
+        "consumption": 2180
+    }
+]
